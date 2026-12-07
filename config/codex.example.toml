@@ -1,0 +1,4 @@
+# Optional defaults. Merge these keys into your existing Codex config; don't replace it.
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+model_reasoning_summary = "concise"
