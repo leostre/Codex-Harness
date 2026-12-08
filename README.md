@@ -10,8 +10,10 @@
 | [`skills/research-framing/SKILL.md`](skills/research-framing/SKILL.md) | Постановка задачи, гипотезы и протокол исследования. |
 | [`skills/research-execution/SKILL.md`](skills/research-execution/SKILL.md) | Реализация и воспроизводимые запуски: `EXP-*`, `BL-*`, артефакты и отдельный PR для эксперимента с изменениями ядра. |
 | [`skills/research-handoff/SKILL.md`](skills/research-handoff/SKILL.md) | Анализ, ограничения, сохранение свидетельств и передача результатов. |
+| [`skills/experiment-monitoring/SKILL.md`](skills/experiment-monitoring/SKILL.md) | Проверка запущенных расчётов и короткие отчёты о прогрессе, завершении и сбоях. |
+| [`skills/baseline-selection/SKILL.md`](skills/baseline-selection/SKILL.md) | Подбор бейзлайнов с пояснениями и явный выбор пользователя перед сравнением. |
 
-Все четыре файла скопированы без изменений из одноимённых каталогов `~/.agents/skills/`. Системные и установленные сторонние скиллы не включены.
+Файлы скиллов скопированы без изменений из одноимённых каталогов `~/.agents/skills/`. Системные и установленные сторонние скиллы не включены.
 
 ## Дополнительные материалы
 
