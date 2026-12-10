@@ -12,6 +12,7 @@
 | [`skills/research-handoff/SKILL.md`](skills/research-handoff/SKILL.md) | Анализ, ограничения, сохранение свидетельств и передача результатов. |
 | [`skills/experiment-monitoring/SKILL.md`](skills/experiment-monitoring/SKILL.md) | Проверка запущенных расчётов и короткие отчёты о прогрессе, завершении и сбоях. |
 | [`skills/baseline-selection/SKILL.md`](skills/baseline-selection/SKILL.md) | Подбор бейзлайнов с пояснениями и явный выбор пользователя перед сравнением. |
+| [`skills/glossary-authoring/SKILL.md`](skills/glossary-authoring/SKILL.md) | Двуязычный глоссарий: точные определения, формулы, нумерация и перекрёстные ссылки. |
 
 Файлы скиллов скопированы без изменений из одноимённых каталогов `~/.agents/skills/`. Системные и установленные сторонние скиллы не включены.
 
